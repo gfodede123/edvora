@@ -1,0 +1,30 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+android/.gradle/
+**/generated_plugin_registrant.dart
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# web build artifacts (do NOT commit build outputs)
+build/
+
+# local environment files
+.env
+.env.*
+secrets.json
+*.keystore
+
+# IDE-specific
+*.iml
+.DS_Store
